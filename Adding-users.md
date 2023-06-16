@@ -1,0 +1,1 @@
+To get started, make sure you're on the right page, navigate to: Home -> World, Edit -> Users.
