@@ -24,3 +24,5 @@ A new page will open:
 
 ![](https://github.com/SageMC-Development/SageMC-Docs/blob/main/homepage.png?raw=true)
 
+And whoops! You already see the EDIT button, you can now start editing and personalizing your own world!
+
