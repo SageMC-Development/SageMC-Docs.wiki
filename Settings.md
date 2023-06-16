@@ -25,3 +25,19 @@ You have the following options for this:
 * True, with this you ensure that visitors are always allowed to do so.
 * False, prohibit visitors from boarding minecarts.
 * Remove, fall back to default (false).
+
+## Coral dry:
+This determines whether coral can dry out.
+You have the following options for this:
+* True, Coral can dry out.
+* False, Coral can't dry out.
+* Remove, fall back to default (true).
+
+## Gamemode:
+This determines the game mode each player is in:
+You have the following options for this:
+* Creative, all players spawn in Creative. (Including yourself)
+* Survival, all players spawn in Survival. (Including yourself)
+* Adventure, all players spawn in Adventure. (Including yourself)
+* Spectator, all players spawn in Spectator. (Including yourself)
+* Remove, fall back to default (Creative).
