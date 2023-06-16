@@ -1,4 +1,4 @@
-To get started, make sure you're on the right page, navigate to: Home -> World, Edit -> Users.
+To get started, make sure you're on the right page, navigate to: Home -> `World, Edit -> Users.`
 
 ![](https://github.com/SageMC-Development/SageMC-Docs/blob/main/users.png?raw=true)
 
