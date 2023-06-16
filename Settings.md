@@ -4,6 +4,8 @@ To get started, make sure you're on the right page, navigate to: Home -> World, 
 
 You will see this page, changing settings is quite easy. You have the options:
 
+# `Available from Tier 0:`
+
 ## Alias:
 An alias is a characteristic by which you recognize your world, this can be found at: Joinen, World Info and in the overview menu of all your worlds.
 You have a text field and can enter here how you want to name your own world.
