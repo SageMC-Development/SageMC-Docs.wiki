@@ -20,8 +20,6 @@ You can set the weather in different factors:
 ## Vehicle Enter:
 This allows you to determine whether guests are allowed to sit in minecarts.
 You have the following options for this:
-True, with this you ensure that visitors are always allowed to do so.
-False, prohibit visitors from boarding minecarts.
-Remove, fall back to default (false).
-* Storm, causes heavy rain combined with lightning.
-* Remove, with this you set it to default and it will automatically cycle between the above factors.
+* True, with this you ensure that visitors are always allowed to do so.
+* False, prohibit visitors from boarding minecarts.
+* Remove, fall back to default (false).
