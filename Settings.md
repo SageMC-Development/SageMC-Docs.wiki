@@ -34,10 +34,10 @@ You have the following options for this:
 * Remove, fall back to default (true).
 
 ## Gamemode:
-This determines the game mode each player is in:
+This determines the game mode each player is in (Including yourself):
 You have the following options for this:
-* Creative, all players spawn in Creative. (Including yourself)
-* Survival, all players spawn in Survival. (Including yourself)
-* Adventure, all players spawn in Adventure. (Including yourself)
-* Spectator, all players spawn in Spectator. (Including yourself)
+* Creative, all players spawn in Creative.
+* Survival, all players spawn in Survival.
+* Adventure, all players spawn in Adventure.
+* Spectator, all players spawn in Spectator.
 * Remove, fall back to default (Creative).
