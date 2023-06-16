@@ -3,10 +3,6 @@ To get started, make sure you're on the right page, navigate to: Home -> World, 
 ![](https://github.com/SageMC-Development/SageMC-Docs/blob/main/users.png?raw=true)
 
 You will see this page, adding a player is quite easy. You have 4 options:
-* Trust
-* Add
-* Ban
-* Remove
 
 ## Trust:
 Even if you choose this option you trust the player 100%.
