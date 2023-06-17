@@ -1,4 +1,4 @@
-To get started, make sure you're on the right page, navigate to: `Home -> World, Edit -> Settings.`
+To get started, make sure you're on the right page, navigate to: `Home -> World, Edit -> Settings`.
 
 ![](https://github.com/SageMC-Development/SageMC-Docs/blob/main/settings.png?raw=true)
 
