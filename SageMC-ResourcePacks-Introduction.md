@@ -44,7 +44,7 @@ If you want a detailed instruction on how to make one, we have an explanation wi
 The file is now saved and automatically updated in your pack. If you selected golden_hoe.json your model will now be on a golden hoe.
 </details>
 <details>
-<summary>Importing as a bock.</summary>
+<summary>Importing as a block.</summary>
 <br>
 
 1. In blockbench: `File -> Export -> Export Block / Item Model`
