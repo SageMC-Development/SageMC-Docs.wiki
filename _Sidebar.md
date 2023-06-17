@@ -10,8 +10,8 @@
 
  **Addons:**
  - ResourcePacks:
-   - [Introduction](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-ResourcePacks)
-   - [SageMC-Map](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Map)
-  * [SageMC-Audio](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Audio)
-  * [SageMC-Achievements](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Achievements)
-  * [SageMC-CommandBlocks](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-CommandBlocks)
+  - [Introduction](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-ResourcePacks)
+  - [SageMC-Map](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Map)
+ - [SageMC-Audio](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Audio)
+ - [SageMC-Achievements](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Achievements)
+ - [SageMC-CommandBlocks](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-CommandBlocks)
