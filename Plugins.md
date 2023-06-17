@@ -1,0 +1,1 @@
+![](https://github.com/SageMC-Development/SageMC-Docs/blob/main/plugins.png?raw=true)
