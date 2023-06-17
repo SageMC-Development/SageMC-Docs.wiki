@@ -11,3 +11,6 @@ From here we go through the steps tutorial of how to import and finally upload a
   - [VisualStudioCode](https://code.visualstudio.com/) (We use)
   - [Notepad](https://apps.microsoft.com/store/detail/windows-notepad/9MSMLRH6LZF3) (We use)
   - [Notepad++](https://notepad-plus-plus.org/downloads/)
+
+## Lets tart:
+Download the example pack [here]().
