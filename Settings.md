@@ -30,7 +30,7 @@ You have the following options for this:
 This determines whether coral can dry out.
 You have the following options for this:
 * True, Coral can dry out.
-* False, Coral can't dry out.
+* False, Coral __can't__ dry out.
 * Remove, fall back to default (true).
 
 ## Gamemode:
@@ -41,3 +41,80 @@ You have the following options for this:
 * Adventure, all players spawn in Adventure.
 * Spectator, all players spawn in Spectator.
 * Remove, fall back to default (Creative).
+
+# `Available from Tier 1:`
+
+## Greeting:
+Greeting is sent when a player is on your world. This message can then be seen in the chat.
+You have a text field and can enter here what to say when someone entering your own world.
+
+## Farewell:
+Farewell is sent when a player exit your world. This message can then be seen in the chat.
+You have a text field and can enter here what to say when someone leaving your own world.
+
+# `Available from Tier 2:`
+
+## Guest-Gamemode:
+This determines the game mode each player is in (Only guests):
+You have the following options for this:
+* Creative, all players spawn in Creative.
+* Survival, all players spawn in Survival.
+* Adventure, all players spawn in Adventure.
+* Spectator, all players spawn in Spectator.
+* Remove, fall back to default (Creative).
+
+## Notify-enter:
+Get a message in the chat when someone enters your world, this allows you to keep a close eye on who is currently in your world.
+* True, You get a message when someone is entering your world.
+* False, You __don't__ get a message when someone is entering your world.
+* Remove, fall back to default (false).
+
+## Notify-leave:
+Get a message in the chat when someone leaves your world, this allows you to keep a close eye on who is currently in your world.
+* True, You get a message when someone is leaving your world.
+* False, You __don't__ get a message when someone is leaving your world.
+* Remove, fall back to default (false).
+
+## PvP:
+If you are building a PvP arena or any fun thing where you have to fight, you must use this flag to allow it.
+* True, Players can PvP with each other.
+* False, Players __can't__ PvP with each other.
+* Remove, fall back to default (false).
+
+## No-worldedit:
+If you want to trust people, but not that they can use worldedit, you can apply this flag. This cancels all worldedit actions and nothing big can happen in a very short time.
+* True, Players __can't__ worldedit.
+* False, Player can worldedit.
+* Remove, fall back to default (false).
+
+## Redstone:
+Did you make anything out of redstone? But does it get completely out of hand, or do you get complaints from lagg but you don't know where the redstone creation is located? Use this flag, with this you can turn all redstone on / off in one hand without too much hassle.
+* True, Redstone is enabled.
+* False, Redstone is disabled.
+* Remove, fall back to default (true).
+
+# `Available from Tier 4:`
+
+## Untrusted-visit:
+Don't you want worried visitors to pass by and want to build quietly without others disturbing you. Use this flag to prevent untrusted people from coming by and disturbing you in your world.
+* True, Untrusted people can come by.
+* False, Untrusted people __can't__ come by.
+* Remove, fall back to default (true).
+
+## Item-drop:
+This stops players from dropping items.
+* True, Players can drop items.
+* False, Players __can't__ drop items.
+* Remove, fall back to default (true).
+
+## Item-pickup:
+Prevent players from picking up items.
+* True, Players can pickup items.
+* False, Players can't pickup items.
+* Remove, fall back to default (true).
+
+## Keep-inventory:
+When dying you keep your inventory.
+* True, keep-inventory is enabled.
+* False, keep-inventory is disabled.
+* Remove, fall back to default (false).
