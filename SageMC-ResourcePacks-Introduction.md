@@ -13,4 +13,4 @@ From here we go through the steps tutorial of how to import and finally upload a
   - [Notepad++](https://notepad-plus-plus.org/downloads/)
 
 ## Lets tart:
-Download the example pack [here]().
+Download the example pack [here](https://github.com/SageMC-Development/SageMC-Docs/blob/main/examples/SageMC_Example_Pack.zip).
