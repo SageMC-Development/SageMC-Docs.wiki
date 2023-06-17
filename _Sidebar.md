@@ -9,7 +9,7 @@
   * [Settings](https://github.com/SageMC-Development/SageMC-Docs/wiki/Settings)
 
  **Addons:**
-  * **ResourcePacks:**
+ - ResourcePacks:
    - [Introduction](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-ResourcePacks)
    - [SageMC-Map](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Map)
   * [SageMC-Audio](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Audio)
