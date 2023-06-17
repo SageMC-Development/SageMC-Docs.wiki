@@ -1,17 +1,17 @@
 [Home](https://github.com/SageMC-Development/SageMC-Docs/wiki)
 
-# CreativeWorlds:
- **Basics:**
-  * [Introduction](https://github.com/SageMC-Development/SageMC-Docs/wiki/Introduction)
-  * [Console](https://github.com/SageMC-Development/SageMC-Docs/wiki/Console)
-  * [Users](https://github.com/SageMC-Development/SageMC-Docs/wiki/Adding-users)
-  * [Plugins](https://github.com/SageMC-Development/SageMC-Docs/wiki/Plugins)
-  * [Settings](https://github.com/SageMC-Development/SageMC-Docs/wiki/Settings)
+- # CreativeWorlds:
+  - **Basics:**
+    - * [Introduction](https://github.com/SageMC-Development/SageMC-Docs/wiki/Introduction)
+    - * [Console](https://github.com/SageMC-Development/SageMC-Docs/wiki/Console)
+    - * [Users](https://github.com/SageMC-Development/SageMC-Docs/wiki/Adding-users)
+    - * [Plugins](https://github.com/SageMC-Development/SageMC-Docs/wiki/Plugins)
+    - * [Settings](https://github.com/SageMC-Development/SageMC-Docs/wiki/Settings)
 
- **Addons:**
- - ResourcePacks:
-   - [Introduction](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-ResourcePacks)
-   - [SageMC-Map](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Map)
+  - **Addons:**
+    - ResourcePacks:
+      - [Introduction](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-ResourcePacks)
+      - [SageMC-Map](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Map)
  - [SageMC-Audio](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Audio)
  - [SageMC-Achievements](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Achievements)
  - [SageMC-CommandBlocks](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-CommandBlocks)
