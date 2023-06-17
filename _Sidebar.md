@@ -12,6 +12,7 @@
     - ResourcePacks:
       - [Introduction](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-ResourcePacks-Introduction)
       - [Commands](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-ResourcePacks-Commands)
+      - [Signs](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-ResourcePacks-Signs)
  - [SageMC-Map](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Map)
  - [SageMC-Audio](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Audio)
  - [SageMC-Achievements](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Achievements)
