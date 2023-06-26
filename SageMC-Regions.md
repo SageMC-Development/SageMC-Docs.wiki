@@ -1,5 +1,4 @@
 
-![Schermafbeelding 2023-06-26 200731](https://github.com/SageMC-Development/SageMC-Docs/assets/137557442/d4e001e2-efec-461a-9576-a7d5a8b78d3a)
 Create regions to add cool music to your world.
 
 # Region create:
@@ -22,5 +21,9 @@ Region info will display.
 - The name of the region.
 - The owner of the region.
 - And the location of the region, First position / Second position.
+
+![Schermafbeelding 2023-06-26 200731](https://github.com/SageMC-Development/SageMC-Docs/assets/137557442/d4e001e2-efec-461a-9576-a7d5a8b78d3a)
+*When you use the command region info.*
+
 # Region list:
 Region list will show the list of all the regions. `/region list`
