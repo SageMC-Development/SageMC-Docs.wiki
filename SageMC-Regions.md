@@ -6,6 +6,7 @@ First you need to create with worldedit a cube, you can choose how big the regio
 2. Use left mouse button to make a first position.
 3. Use then the right mouse button to make a second position.
 4. There will display fire, now this will show how big the region will be. 
+
 ![2023-06-26_19 44 37](https://github.com/SageMC-Development/SageMC-Docs/assets/137557442/f3d8a051-02b8-47ba-a809-e57b1f09e9cb)
 
 # Region delete:
