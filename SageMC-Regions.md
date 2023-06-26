@@ -11,7 +11,8 @@ First you need to create with worldedit a cube, you can choose how big the regio
 ![2023-06-26_19 44 37](https://github.com/SageMC-Development/SageMC-Docs/assets/137557442/f3d8a051-02b8-47ba-a809-e57b1f09e9cb)
 
 # Region delete:
-When you will delete the region you can use the next command `/region delete` Note: This will only works when you stand in the region that you will delete.
+When you will delete the region you can use the next command `/region delete` 
+Note: This will only works when you stand in the region that you will delete.
 
 # Region info:
 
