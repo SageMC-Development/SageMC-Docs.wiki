@@ -10,7 +10,7 @@
 
   * Addons:
     - Regions:
-      - [Introduction](
+      - [Commands](
     - ResourcePacks:
       - [Introduction](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-ResourcePacks-Introduction)
       - [Commands](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-ResourcePacks-Commands)
