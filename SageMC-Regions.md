@@ -18,4 +18,4 @@ Note: *This will only works when you stand in the region that you will delete.*
 # Region info:
 
 # Region list:
-Region list will show the list of all the regions `/region list`.
+Region list will show the list of all the regions. `/region list`
