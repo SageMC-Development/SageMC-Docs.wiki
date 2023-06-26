@@ -19,5 +19,6 @@
       - [Introduction](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Achievements-Introduction)
       - [Commands](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Achievements-Commands)
       - [Signs](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Achievements-Signs)
+      - [Regions](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Achievements-Regions)
       - [Editor](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Achievements-Editor)
  
