@@ -1,1 +1,1 @@
-Create with worldedit cool regions for audio.
+Create regions to add cool music to your world.
