@@ -1,3 +1,5 @@
+
+![Schermafbeelding 2023-06-26 200731](https://github.com/SageMC-Development/SageMC-Docs/assets/137557442/d4e001e2-efec-461a-9576-a7d5a8b78d3a)
 Create regions to add cool music to your world.
 
 # Region create:
