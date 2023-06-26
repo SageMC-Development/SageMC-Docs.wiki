@@ -18,7 +18,7 @@ When you will delete the region you can use the next command. `/region delete`
 - Note: *This will only works when you stand in the region that you will delete.*
 
 # Viewing the information about a region:
-Region info will display. `/region info`.
+Region info will display. `/region info`
 - The name of the region.
 - The owner of the region.
 - And the location of the region, First position / Second position.
@@ -29,4 +29,4 @@ Region info will display. `/region info`.
 *When you use the command region info.*
 
 # Viewing all the regions:
-Region list will show the list of all the regions. `/region list`.
+Region list will show the list of all the regions. `/region list`
