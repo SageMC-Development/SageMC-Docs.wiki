@@ -13,7 +13,7 @@ First you need to create with worldedit a cube, you can choose how big the regio
 # Region delete:
 When you will delete the region you can use the next command. `/region delete` 
 
--Note: *This will only works when you stand in the region that you will delete.*
+- Note: *This will only works when you stand in the region that you will delete.*
 
 # Region info:
 Region info will display.
