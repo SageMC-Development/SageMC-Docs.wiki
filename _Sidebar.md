@@ -9,8 +9,7 @@
     - [Settings](https://github.com/SageMC-Development/SageMC-Docs/wiki/Settings)
 
   * Addons:
-    - Regions
-    - [Commands](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Regions)
+    - Regions - [Commands](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Regions)
 
     - ResourcePacks:
       - [Introduction](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-ResourcePacks-Introduction)
