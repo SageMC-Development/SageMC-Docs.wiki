@@ -1,7 +1,8 @@
 Create regions to add cool music to your world.
 
 # Region create:
-First you need to create with worldedit a cube region to begin, use the command `/region create <name>` to create a region.
+First you need to create with worldedit a cube, you can choose how big the region will be.
+# 1
 
 # Region delete:
 Will you delete your region
