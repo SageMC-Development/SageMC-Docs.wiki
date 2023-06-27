@@ -24,7 +24,7 @@ This sign will perform an audio action to all players in the train, this one spe
 ```
 [!train]
 audio preload
-
+<url>
 
 ```
 
@@ -33,6 +33,6 @@ This sign will perform an audio action to all players in the train, this specifi
 ```
 [!train]
 audio loadplay
-
+<url>
 
 ```
