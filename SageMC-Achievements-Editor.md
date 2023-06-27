@@ -1,8 +1,8 @@
 ## Open the webeditor:
 
 1. Open [my.sagemc.nl](https://my.sagemc.nl/), navigate to: Home -> World, Edit -> Plugins -> SageMC-Achievements, if you do not yet know how to do this, click [here](https://github.com/SageMC-Development/SageMC-Docs/wiki/Introduction#editing-a-world).
-2. Click on the: edit button.
-3. Click now on the button: Create new.
+2. Click on the: `edit` button.
+3. Click now on the button: `Create new`.
 4. Insert under name, the name of your new achievement.
 5. Insert under description, the description. This is what players are about to see.
 
