@@ -26,7 +26,7 @@
       - [TrainCarts](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Achievements-Traincarts)
       - [Editor](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Achievements-Editor)
     - Audio:
-      - [Introduction](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Audio-Media)
+      - [Introduction](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Audio-Introduction)
       - [Media](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Audio-Media)
       - [Selectors](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Audio-Selectors)
       - [Play/Stop](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Audio-Play)
@@ -35,3 +35,5 @@
       - [Regions](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Audio-Regions)
       - [TrainCarts](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Audio-Traincarts)
       - [Editor/Alias](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Audio-Editor)
+    - Map:
+      - [Introduction](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Audio-Introduction)
