@@ -24,7 +24,7 @@ Example(s):
 ```
 /sageaudiomc play r:10 a:rickroll
 ```
-This will play for all players who are in radius of 10 blocks whose command was executed.
+> This will play for all players who are in radius of 10 blocks whose command was executed.
 ​
 ## World selector:
 `w:current` All players in current world.
@@ -36,12 +36,12 @@ Example(s):
 ```
 /sageaudiomc play w:current a:rickroll
 ```
-This will start playing audio to anyone in the world from which this command was executed.
+> This will start playing audio to anyone in the world from which this command was executed.
 
 ```
 /sageaudiomc play w:world a:rickroll
 ```
-This will start playing audio to anyone in the world that is specified.
+> This will start playing audio to anyone in the world that is specified.
 ​
 ## Region selector:
 `rg:<regionname>`
@@ -50,4 +50,4 @@ Example(s):
 ```
 /sageaudiomc play rg:region1 a:rickroll
 ```
-This will play audio to anyone who is in the region specified.
+> This will play audio to anyone who is in the region specified.
