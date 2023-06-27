@@ -1,5 +1,5 @@
 This is useful for stopping sound from a selector.
-## Playing media:
+## Stopping media:
 ```
 /sageaudiomc stop <selector>
 ```
