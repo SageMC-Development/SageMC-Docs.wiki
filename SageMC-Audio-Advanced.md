@@ -10,7 +10,6 @@ You need the following to make this command work:
 - [Selector](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Audio-Selectors)
 - [Media File](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Audio-Media)
 
-​
 ## Playing preloaded audio:
 ```
 /sageaudiomc advanced loadplay <selector> <url>
