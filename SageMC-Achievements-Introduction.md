@@ -6,7 +6,7 @@ New Achievement unlocked!
 ---------------------------
 ```
 
-Articles on this topic:
+## Articles on this topic:
 - [Introduction](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Achievements-Introduction)
 - [Commands](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Achievements-Commands)
 - [Selectors](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Achievements-Selectors)
