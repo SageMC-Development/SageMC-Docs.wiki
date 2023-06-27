@@ -1,14 +1,14 @@
 [Home](https://github.com/SageMC-Development/SageMC-Docs/wiki)
 
 - # CreativeWorlds:
-  *Basics:*
+  - Basics:
     - [Introduction](https://github.com/SageMC-Development/SageMC-Docs/wiki/Introduction)
     - [Console](https://github.com/SageMC-Development/SageMC-Docs/wiki/Console)
     - [Users](https://github.com/SageMC-Development/SageMC-Docs/wiki/Adding-users)
     - [Plugins](https://github.com/SageMC-Development/SageMC-Docs/wiki/Plugins)
     - [Settings](https://github.com/SageMC-Development/SageMC-Docs/wiki/Settings)
 
-  *Addons:*
+  - Addons:
     - Regions:
       - [Introduction](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Regions-Introduction)
       - [Commands](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Regions-Commands)
