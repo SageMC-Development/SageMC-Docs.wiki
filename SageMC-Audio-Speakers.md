@@ -1,6 +1,6 @@
 Using speakers inside your world.
 
-## Creating a new speaker
+## Creating a new speaker:
 ```
 /sageaudiomc speaker create <url>
 ```
@@ -10,7 +10,7 @@ You need the following to make the command work:
 - [Media File](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Audio-Media)
 
 ​
-## Viewing nearby speakers
+## Viewing nearby speakers:
 ```
 /sageaudiomc speaker menu
 ```
@@ -21,7 +21,7 @@ You need the following to make the command work:
 > - View speaker information.
 
 ​
-## Cleaning up speakers
+## Cleaning up speakers:
 ```
 /sageaudiomc speaker gc
 ```
