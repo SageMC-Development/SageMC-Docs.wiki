@@ -1,4 +1,4 @@
-This is useful for playing sound to a selector.
+This is useful for stopping sound from a selector.
 ## Playing media:
 ```
 /sageaudiomc stop <selector>
