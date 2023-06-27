@@ -10,11 +10,9 @@
     - [Settings](https://github.com/SageMC-Development/SageMC-Docs/wiki/Settings)
 
   - Addons:
-<details>
-    - <summary>Regions</summary>
-    [Introduction](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Regions-Introduction)
-    [Commands](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Regions-Commands)
-</details>
+    - Regions
+      - [Introduction](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Regions-Introduction)
+      - [Commands](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Regions-Commands)
     - ResourcePacks:
       - [Introduction](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-ResourcePacks-Introduction)
       - [Commands](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-ResourcePacks-Commands)
