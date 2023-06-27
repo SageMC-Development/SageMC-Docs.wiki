@@ -9,7 +9,6 @@ audio play
 
 ```
 
-​
 Stopping audio by sign:
 This sign will perform an audio action to all players in the train, this specifically ensures that the passengers get a stop action.
 ```
