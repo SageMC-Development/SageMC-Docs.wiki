@@ -1,3 +1,4 @@
+
 [Home](https://github.com/SageMC-Development/SageMC-Docs/wiki)
 
 - # CreativeWorlds:
@@ -9,9 +10,11 @@
     - [Settings](https://github.com/SageMC-Development/SageMC-Docs/wiki/Settings)
 
   - Addons:
-    - Regions:
-      - [Introduction](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Regions-Introduction)
-      - [Commands](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Regions-Commands)
+<details>
+    - <summary>Regions</summary>
+    [Introduction](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Regions-Introduction)
+    [Commands](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Regions-Commands)
+</details>
     - ResourcePacks:
       - [Introduction](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-ResourcePacks-Introduction)
       - [Commands](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-ResourcePacks-Commands)
@@ -35,4 +38,3 @@
       - [Regions](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Audio-Regions)
       - [TrainCarts](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Audio-Traincarts)
       - [Editor/Alias](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Audio-Editor)
- 
