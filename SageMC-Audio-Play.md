@@ -1,9 +1,9 @@
-This is useful for playing sound to a selector.
-## Playing media:
+This is useful for stopping sound at a selector.
+## Stopping media:
 ```
-/sageaudiomc play <selector> <url>
+/sageaudiomc stop <selector>
 ```
-> This will play the specified audio at the client.
+> This will stop ALL audio at a client.
 
 You need the following to make this command work:
 - [Selector](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Audio-Selectors)
