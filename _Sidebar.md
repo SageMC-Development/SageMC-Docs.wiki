@@ -24,4 +24,15 @@
       - [Regions](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Achievements-Regions)
       - [TrainCarts](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Achievements-Traincarts)
       - [Editor](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Achievements-Editor)
+    - Audio:
+      - [Introduction](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Audio-Media)
+      - [Media](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Audio-Media)
+      - [Selectors](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Audio-Selectors)
+      - [Play](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Audio-Play)
+      - [Speakers](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Audio-Speakers)
+      - [Advanced](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Audio-Advanced)
+      - [Stop](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Audio-Stop)
+      - [Regions](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Audio-Regions)
+      - [TrainCarts](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Audio-Traincarts)
+      - [Editor/Alias](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Audio-Editor)
  
