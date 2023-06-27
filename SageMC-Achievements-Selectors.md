@@ -1,6 +1,3 @@
-# Selectors
-Achievements selectors.
-
 ## Achievement grant:
 Achievement grant is a command that will give a player the achievement.
 `/achievement grant p:<player> <achievement>`
