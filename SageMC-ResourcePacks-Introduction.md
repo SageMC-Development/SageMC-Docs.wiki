@@ -57,3 +57,9 @@ The file is now saved and automatically updated in your pack. If you selected st
 </details>
 
 To update the pack ingame press: `F3 + T` ingame. (Reload resource packs)
+
+Articles on this topic:
+- [Introduction](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-ResourcePacks-Introduction)
+- [Commands](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-ResourcePacks-Commands)
+- [Signs](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-ResourcePacks-Signs)
+- [Editor](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-ResourcePacks-Editor)
