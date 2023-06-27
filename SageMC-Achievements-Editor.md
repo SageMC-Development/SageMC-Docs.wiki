@@ -11,4 +11,4 @@
 
 6. Press the green button to save it, or red button to delete, but assume you don't need that right now.
 
-7. It syncs automatically, so you can now use commands and signs to invoke the pack to load.
+7. It syncs automatically, so you can now use commands and signs to invoke the achievement to grant.
