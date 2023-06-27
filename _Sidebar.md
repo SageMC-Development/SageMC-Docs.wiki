@@ -37,3 +37,6 @@
       - [Editor/Alias](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Audio-Editor)
     - Map:
       - [Introduction](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Map-Introduction)
+    - WirelessRedstone:
+      - [Introduction](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-WirelessRedstone-Introduction)
+      - [Gates](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-WirelessRedstone-Gates)
