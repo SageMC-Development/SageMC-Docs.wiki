@@ -52,6 +52,9 @@ You have a text field and can enter here what to say when someone entering your 
 Farewell is sent when a player exit your world. This message can then be seen in the chat.
 You have a text field and can enter here what to say when someone leaving your own world.
 
+## Time:
+Change the time of the world.
+
 # `Available from Tier 2:`
 
 ## Guest-Gamemode:
