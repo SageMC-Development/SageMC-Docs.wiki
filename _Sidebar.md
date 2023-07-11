@@ -40,3 +40,8 @@
     - WirelessRedstone:
       - [Introduction](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-WirelessRedstone-Introduction)
       - [Gates](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-WirelessRedstone-Gates)
+    - Lights:
+      - [Introduction](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Lights-Introduction)
+      - [Commands](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Lights-Commands)
+      - [Signs](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Lights-Signs)
+      - [Editor](https://github.com/SageMC-Development/SageMC-Docs/wiki/SageMC-Lights-Editor)
