@@ -6,7 +6,7 @@
 
 `/light create <group>`
 
-Enter the group name by coming up with a name. You can then assign this group several times and also change it from several places by means of commands or signs.
+Enter the group name by coming up with a name. You can then assign this group several times and also change it from several places by means of commands or signs. Look at the lamp if you want to change it.
 
 # Setting a light:
 
