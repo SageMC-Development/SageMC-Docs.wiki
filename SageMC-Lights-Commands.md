@@ -1,3 +1,7 @@
+# Getting a light:
+
+`/light give`
+
 # Creating a light:
 
 `/light create <group>`
